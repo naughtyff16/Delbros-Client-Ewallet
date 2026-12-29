@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Environment files hold real settings — only the template is committed
+.env
+.env.*
+!.env.example
+
+# Unit tests stay local (not pushed to GitHub)
+*.test.ts
+*.test.tsx
